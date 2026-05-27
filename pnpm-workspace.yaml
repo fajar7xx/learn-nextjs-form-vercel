@@ -1,3 +1,12 @@
+# pnpm-workspace.yaml
+packages:
+  - "app/**"
+  - "packages/**"
+
+# Pindahkan daftar package ke sini (sesuaikan dengan yang sebelumnya ada di package.json)
 allowBuilds:
-  bcrypt: false
-  sharp: false
+  bcrypt: true
+  sharp: true
+  esbuild: true
+  unrs-resolver: false
+  # tambahkan package lain jika ada
